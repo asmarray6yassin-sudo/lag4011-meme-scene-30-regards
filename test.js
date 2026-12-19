@@ -1,0 +1,16 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {lire,vide,ajouter}=require('./analyse');
+assert.equal(lire('Sa main se lève et elle regarde.').famille,0);
+assert.equal(lire('Une tasse jaune devant la porte.').famille,1);
+assert.equal(lire('Elle salue son ami.').famille,2);
+assert.equal(lire('Une main devant une porte.').famille,3);
+assert.equal(lire('Un instant étrange.').famille,4);
+assert.equal(lire('Elle semble contente.').ton,0);
+assert.equal(lire('Il semble fâché.').ton,1);
+assert.equal(lire('Il est heureux mais inquiet.').ton,2);
+assert.equal(lire('Elle ne semble pas fâchée.').ton,3);
+const s=vide();ajouter(s,'PC, ordinateur, écran, ordi.');
+assert.equal(s.mots.ordinateur,1);
+assert.equal(s.n,1);
+console.log('Tests du lexique réussis.');
