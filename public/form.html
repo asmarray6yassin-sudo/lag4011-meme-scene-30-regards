@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Même scène, 30 regards</title><link rel="stylesheet" href="/style.css"></head>
+<body class="phone"><main>
+<p class="over">LAG4011 &nbsp; / &nbsp; Fiche 2</p>
+<h1>Même scène, 30 regards</h1>
+<form id="form" autocomplete="off">
+<label for="texte">Que se passe-t-il dans cette scène ?</label>
+<p>Écrivez deux ou trois phrases en français, sans nom ni information personnelle.</p>
+<textarea id="texte" minlength="5" maxlength="500" rows="5" required autocomplete="off" placeholder="Je vois…" spellcheck="false"></textarea>
+<small id="count">0 / 500</small>
+<p class="info">La participation est libre. Le PC du groupe analyse votre texte sur le réseau local. Seuls les décomptes anonymes apparaissent à l’écran. L’application ne conserve pas vos phrases.</p>
+<label class="agree"><input type="checkbox" id="ok" required>J’accepte de participer et de faire analyser mon texte pour cette activité.</label>
+<button type="submit">Envoyer ma description</button>
+<p role="alert" id="error"></p></form>
+<section id="thanks" hidden><h2>Merci pour votre participation !</h2><p>Votre description compte dans les résultats. Vous pouvez fermer cette page.</p></section>
+</main><script src="/form.js"></script></body></html>
