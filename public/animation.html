@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Même scène, 30 regards</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="stage">
+<header><b>Même scène, 30 regards</b><nav>
+<button id="scene">Voir la scène</button><button id="collect">Collecte</button><button id="show">Résultats</button><button id="demo">Exemple fictif</button>
+</nav></header>
+<p id="offline" role="alert" hidden>Connexion interrompue. Vérifiez le serveur local.</p>
+<section id="join">
+<div class="intro">
+<p class="over" id="state">Collecte</p>
+<h1>Que se passe-t-il<br>dans cette scène ?</h1>
+<p>Scannez le code QR sur le même réseau Wi-Fi.<br>Écrivez deux ou trois phrases en français, sans vous concerter.</p>
+<p class="subtle">La participation est libre. Ne donnez aucun nom.</p>
+<div class="actions"><button id="timer">Lancer les 2 minutes</button><strong id="time" aria-live="off"></strong></div>
+</div>
+<div class="scan"><img id="qr" alt="Code QR du formulaire" width="360" height="360"><strong id="address"></strong><select id="ip" aria-label="Adresse du réseau local"></select><p id="lan" hidden>Cette adresse fonctionne uniquement sur ce PC.</p></div>
+</section>
+<section id="board" hidden>
+<div class="summary"><h1 id="title"></h1><strong id="total"></strong></div>
+<div id="chart"><div><h2>Familles de perception</h2><div id="families"></div></div>
+<div><h2>Tonalité du texte</h2><div id="tone"></div><h2>Mots-clés regroupés</h2><div id="keywords"></div></div></div>
+<p class="small">Les nombres indiquent combien de descriptions mentionnent chaque mot ou relèvent de chaque catégorie. Une réponse peut contenir plusieurs mots-clés.</p>
+</section>
+<footer id="tools"><strong id="counter"></strong><button id="toggle">Fermer la collecte</button><a id="manual" target="_blank" rel="noopener">Saisie sur ce PC</a><button id="clear">Effacer la séance</button></footer>
+</main>
+<div id="photo" hidden tabindex="0" role="button" aria-label="Revenir à la collecte"><img src="/scene.png" alt="Scène à observer"></div>
+<script src="/animation.js"></script></body></html>
